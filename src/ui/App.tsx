@@ -169,7 +169,7 @@ export function App() {
               <input id="file" type="file" accept=".pdf,.docx,.txt,.log,.md,.csv,.json,text/*" onChange={pick} disabled={loading} />
               <UploadIcon />
               <strong>Dosyayı buraya sürükle ya da tıklayıp seç</strong>
-              <span>PDF, DOCX, TXT, log | cihazınızdan çıkmaz</span>
+              <span>PDF, DOCX, TXT | cihazınızdan çıkmaz</span>
             </label>
             {loading && <p role="status" className="status">Dosya okunuyor...</p>}
             {notice && <p className="notice" role="status">{notice}</p>}
