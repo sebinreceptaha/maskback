@@ -3,9 +3,7 @@
 Bir metni ya da belgeyi paylaşmadan önce içindeki kişisel verileri etiketle gizler, yanıt
 gelince geri çevirir. KVKK ve GDPR açısından üçüncü tarafa veri göndermeden çalışmak için.
 
-Canlı demo: https://sebinreceptaha.github.io/maskback/
-
-[English](#english)
+Hemen kullanın: https://sebinreceptaha.github.io/maskback/
 
 ## Nasıl kullanılır
 
@@ -56,7 +54,7 @@ Testler: `npm test` ve `npm run e2e`. Lisans: MIT.
 Hides personal data behind tokens before you share a text or document, then restores it when
 a reply comes back. Built with KVKK and GDPR in mind.
 
-Live demo: https://sebinreceptaha.github.io/maskback/
+Use it now: https://sebinreceptaha.github.io/maskback/
 
 ### How to use it
 
